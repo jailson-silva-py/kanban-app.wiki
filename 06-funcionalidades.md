@@ -82,4 +82,4 @@ A implementação está fortemente voltada para produtividade e simplicidade, se
 
 ## Próxima página
 
-- [Testes e deploy](./07-testes-e-deploy.md)
+- [Testes e deploy](./07-testes-e-deploy)

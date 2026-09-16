@@ -91,4 +91,4 @@ O projeto deve beneficiar de uma pipeline com:
 
 ## Próxima página
 
-- [Troubleshooting](./08-troubleshooting.md)
+- [Troubleshooting](./08-troubleshooting)

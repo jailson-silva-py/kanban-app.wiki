@@ -93,4 +93,4 @@ Algumas ideias mencionadas no README, como colaboração em tempo real e compart
 
 ## Próxima página
 
-- [Arquitetura do sistema](./02-arquitetura.md)
+- [Arquitetura do sistema](./02-arquitetura)
