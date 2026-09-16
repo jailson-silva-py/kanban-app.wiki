@@ -136,5 +136,4 @@ A aplicação usa `@tanstack/react-query` para:
 
 ## Próxima página
 
-<<<<<<< HEAD
 - [Configuração do ambiente](./03-configuracao)

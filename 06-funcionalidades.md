@@ -82,5 +82,4 @@ A implementação está fortemente voltada para produtividade e simplicidade, se
 
 ## Próxima página
 
-<<<<<<< HEAD
 - [Testes e deploy](./07-testes-e-deploy)

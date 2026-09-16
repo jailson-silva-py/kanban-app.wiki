@@ -99,5 +99,4 @@ Executa o ESLint.
 
 ## Próxima página
 
-<<<<<<< HEAD
 - [Banco de dados](./04-banco-de-dados)

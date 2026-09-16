@@ -91,5 +91,4 @@ O projeto deve beneficiar de uma pipeline com:
 
 ## Próxima página
 
-<<<<<<< HEAD
 - [Troubleshooting](./08-troubleshooting)

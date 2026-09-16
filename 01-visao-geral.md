@@ -92,6 +92,4 @@ Ao arrastar tarefas entre colunas e reorganizar cards, o usuário consegue ajust
 Algumas ideias mencionadas no README, como colaboração em tempo real e compartilhamento de boards, foram descritas como roadmap, mas não foram confirmadas como implementadas na análise atual do código.
 
 ## Próxima página
-
-<<<<<<< HEAD
 - [Arquitetura do sistema](./02-arquitetura)
