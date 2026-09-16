@@ -84,6 +84,3 @@ A implementação está fortemente voltada para produtividade e simplicidade, se
 
 <<<<<<< HEAD
 - [Testes e deploy](./07-testes-e-deploy)
-=======
-- [Testes e deploy](./07-testes-e-deploy.md)
->>>>>>> a402c37a3d2697f57506ebdf83eb8de57c8712ed

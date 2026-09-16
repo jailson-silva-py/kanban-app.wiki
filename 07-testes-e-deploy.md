@@ -93,6 +93,3 @@ O projeto deve beneficiar de uma pipeline com:
 
 <<<<<<< HEAD
 - [Troubleshooting](./08-troubleshooting)
-=======
-- [Troubleshooting](./08-troubleshooting.md)
->>>>>>> a402c37a3d2697f57506ebdf83eb8de57c8712ed

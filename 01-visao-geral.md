@@ -95,6 +95,3 @@ Algumas ideias mencionadas no README, como colaboração em tempo real e compart
 
 <<<<<<< HEAD
 - [Arquitetura do sistema](./02-arquitetura)
-=======
-- [Arquitetura do sistema](./02-arquitetura.md)
->>>>>>> a402c37a3d2697f57506ebdf83eb8de57c8712ed
