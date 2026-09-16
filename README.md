@@ -6,14 +6,14 @@ Esta wiki foi organizada em páginas temáticas para facilitar o onboarding, man
 
 ## Navegação
 
-- [Visão geral do produto](./01-visao-geral.md)
-- [Arquitetura do sistema](./02-arquitetura.md)
-- [Configuração do ambiente](./03-configuracao.md)
+- [Visão geral do produto](./01-visao-geral)
+- [Arquitetura do sistema](./02-arquitetura)
+- [Configuração do ambiente](./03-configuracao)
 - [Banco de dados](./04-banco-de-dados.md)
-- [Autenticação e segurança](./05-autenticacao-seguranca.md)
-- [Funcionalidades](./06-funcionalidades.md)
-- [Testes e deploy](./07-testes-e-deploy.md)
-- [Troubleshooting](./08-troubleshooting.md)
+- [Autenticação e segurança](./05-autenticacao-seguranca)
+- [Funcionalidades](./06-funcionalidades)
+- [Testes e deploy](./07-testes-e-deploy)
+- [Troubleshooting](./08-troubleshooting)
 
 ## Visão geral
 

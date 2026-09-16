@@ -130,4 +130,8 @@ A implementação atual mostra uma estrutura sólida para o domínio do Kanban, 
 
 ## Próxima página
 
+<<<<<<< HEAD
 - [Autenticação e segurança](./05-autenticacao-seguranca)
+=======
+- [Autenticação e segurança](./05-autenticacao-seguranca.md)
+>>>>>>> a402c37a3d2697f57506ebdf83eb8de57c8712ed

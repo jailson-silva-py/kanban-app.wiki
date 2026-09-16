@@ -99,4 +99,8 @@ Executa o ESLint.
 
 ## Próxima página
 
+<<<<<<< HEAD
 - [Banco de dados](./04-banco-de-dados)
+=======
+- [Banco de dados](./04-banco-de-dados.md)
+>>>>>>> a402c37a3d2697f57506ebdf83eb8de57c8712ed

@@ -99,4 +99,8 @@ A função `protectedActions` em `src/actions/wrappers.ts` garante:
 
 ## Próxima página
 
+<<<<<<< HEAD
 - [Funcionalidades](./06-funcionalidades)
+=======
+- [Funcionalidades](./06-funcionalidades.md)
+>>>>>>> a402c37a3d2697f57506ebdf83eb8de57c8712ed
